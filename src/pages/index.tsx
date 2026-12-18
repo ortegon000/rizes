@@ -13,7 +13,7 @@ import TextImages from "@components/textImages";
 import TextImages2 from "@components/textImages2";
 import TextImages3 from "@components/textImages3";
 import TextImages4 from "@components/textImages4";
-import Services from "@components/services";
+// import Services from "@components/services"; // temporarily hidden
 import Banner1 from "@components/banner1";
 import ServiceDetails from "@components/serviceDetails";
 import Team from "@components/team";
@@ -187,14 +187,14 @@ export default function Home() {
             id="text-images-1"
             title={
               <>
-                <p className="text-3xl md:text-5xl max-w-md mr-0 ml-auto bg-gradient-to-r from-red-400 to-blue-400 bg-clip-text text-transparent tracking-normal md:tracking-wide leading-normal md:leading-14">
+                <p className="text-3xl md:text-5xl max-w-md mr-0 ml-auto text-white tracking-normal md:tracking-wide leading-normal md:leading-14">
                   <strong>Somos una empresa 100% mexicana</strong> que combina <strong>precisión, pasión y visión estratégica.</strong>
                 </p>
               </>
             }
             subtitle={
               <>
-                <p className="mt-12 text-3xl md:text-5xl max-w-md mr-0 ml-auto bg-gradient-to-r from-red-400 to-blue-400 bg-clip-text text-transparent tracking-normal md:tracking-wide leading-normal md:leading-14">
+                <p className="mt-12 text-3xl md:text-5xl max-w-md mr-0 ml-auto text-white tracking-normal md:tracking-wide leading-normal md:leading-14">
                   Ejecución impecable, <strong>control presupuestal inteligente</strong> y atención a cada detalle.
                 </p>
               </>
@@ -217,16 +217,21 @@ export default function Home() {
             id="text-images-2"
               title={
                 <>
-                  <p className="text-3xl md:text-5xl max-w-md mr-0 ml-auto bg-gradient-to-r font-black from-red-400 to-blue-400 bg-clip-text text-transparent tracking-normal md:tracking-wide leading-normal md:leading-14">
-                    <span className="text-2xl tracking-normal leading-10 block font-medium">Con Rizes las fronteras no son más que una palabra...</span>
-                    ¡Conoce el verdadero significado de romper las fronteras!
+                  <p className="text-3xl md:text-5xl max-w-md mr-0 ml-auto font-black text-white tracking-normal md:tracking-wide leading-normal md:leading-14">
+                    <span className="text-2xl tracking-normal leading-10 block font-medium">
+                      Con Rizes, las fronteras no son un límite.
+                      <br />
+                      ¡Entendemos tu objetivo, diseñamos el camino y hacemos que cada plan llegue a donde tiene que llegar!
+                    </span>
+                    <br />
+                    Desde tu ciudad hasta cualquier punto del mundo,  trabajamos para que tus planes se lleven a cabo, sin importar la distancia.
                   </p>
                 </>
               }
               subtitle={
                 <>
                   <p className="mt-12 text-xl md:text-3xl max-w-md mr-0 ml-auto text-white">
-                    Que los planes se lleven a cabo tal y como los sueñas, ya sean en una playa, en otro país, desde el polo norte o al polo sur...
+                  En Rizes, llevamos tus objetivos mucho más lejos.
                   </p>
                 </>
               }
@@ -249,14 +254,14 @@ export default function Home() {
               title={
                 <>
                   <p className="text-2xl md:text-3xl max-w-md text-white text-center lg:text-left mx-auto lg:mx-0">
-                    Contamos con la capacidad, el equipo y la visión para ejecutar eventos en cualquier rincón del mundo, sin comprometer lo que nos define:
+                  Contamos con la capacidad, la infraestructura, el equipo y la experiencia para atender y ejecutar eventos en cualquier rincón del mundo, con la precisión que exige cada proyecto sin comprometer lo que nos define.
                   </p>
                 </>
               }
               subtitle={
                 <>
-                  <p className="mt-8 md:mt-12 text-4xl md:text-5xl max-w-md text-white font-black text-center lg:text-left mx-auto lg:mx-0">
-                    excelencia, detalle y una calidad que se siente en cada momento.
+                  <p className="mt-8 md:mt-12 text-2xl md:text-3xl max-w-md text-white font-black text-center lg:text-left mx-auto lg:mx-0">
+                  Nuestra experiencia nos permite operar con excelencia, cuidar cada detalle y garantizar una calidad consistente de cada servicio, sin importar la escala o el destino.
                   </p>
                 </>
               }
@@ -285,23 +290,23 @@ export default function Home() {
             id="text-images-4"
               title={
                 <>
-                  <p className="text-4xl md:text-5xl w-full max-w-screen-lg mx-auto font-black bg-gradient-to-r from-red-400 to-blue-400 bg-clip-text text-transparent tracking-wide leading-tight md:leading-14 text-center lg:text-left">
-                    La tecnología está de nuestro lado para que tus ideas le den la vuelta al mundo en <span className="font-normal text-2xl md:text-3xl">segundos con el impacto que estás buscando.</span>
+                  <p className="text-4xl md:text-5xl w-full max-w-screen-lg mx-auto font-black text-white tracking-wide leading-tight md:leading-14 text-center lg:text-left">
+                    La tecnología está de nuestro lado para que tus ideas le den la vuelta al mundo en segundos.
                   </p>
                 </>
               }
               subtitle={
                 <>
                   <p className="mt-8 md:mt-12 text-2xl md:text-3xl max-w-md mx-auto lg:mr-12 lg:ml-auto text-white font-bold text-center lg:text-right">
-                    El significado de “conexión” cambiará cuando notes el impacto que puedes generar con nuestros eventos digitales e híbridos.
+                    El significado de “conexión” cambiará cuando notes el impacto que puedes generar con nuestra propuesta de eventos digitales e híbridos.
                   </p>
                 </>
               }
               description={
                 <>
-                  <p className="text-2xl md:text-3xl max-w-md text-white font-bold mx-auto lg:mx-0 text-center lg:text-left">
+                  {/* <p className="text-2xl md:text-3xl max-w-md text-white font-bold mx-auto lg:mx-0 text-center lg:text-left">
                     Ejecución impecable, <strong>control presupuestal inteligente</strong> y atención a cada detalle.
-                  </p>
+                  </p> */}
                 </>
               }
               image1={Image4_1}
@@ -317,7 +322,8 @@ export default function Home() {
             aria-hidden="true"
           />
 
-          <Services />
+          {/* Temporarily hidden — restore with Services import + canvas5 fadeOut → #services */}
+          {/* <Services /> */}
 
           <div className="mt-[10dvh]">
             <Banner1 id="banner-1" image={Banner1Image} text="Sentirás tranquilidad gracias al profesionalismo de nuestro equipo en todo momento." />
@@ -328,16 +334,16 @@ export default function Home() {
               canvasRef={squareRef}
               title={
                 <>
-                  <p className="text-4xl md:text-6xl w-full max-w-md mt-[100px] font-black bg-gradient-to-r from-red-400 to-blue-400 bg-clip-text text-transparent tracking-normal md:tracking-wide leading-normal md:leading-14">
+                  <p className="text-4xl md:text-6xl w-full max-w-md mt-[100px] font-black text-white tracking-normal md:tracking-wide leading-normal md:leading-14">
                     Lograrás ser el evento que marque tendencia.
                   </p>
                 </>
               }
               subtitle={
                 <>
-                  <p className="mt-[100px] text-4xl max-w-md text-white">
+                  {/* <p className="mt-[100px] text-4xl max-w-md text-white">
                     Garantiza a tus invitados el mejor momento del año gracias a la <span className="font-bold text-4xl">personalización</span> de sus eventos.
-                  </p>
+                  </p> */}
                 </>
               }
               description={

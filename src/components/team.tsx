@@ -23,7 +23,7 @@ export default function Team() {
                             Si estás pensando en alguna experiencia que no encuentres aquí, escríbenos ahora mismo y nuestros asesores te podrán ayudar.
                         </p>
 
-                        <p className="text-2xl md:text-4xl font-black max-w-lg mx-auto lg:mr-0 lg:ml-auto mt-10 md:mt-20 bg-gradient-to-r from-red-400 to-blue-400 bg-clip-text text-transparent tracking-wide leading-tight md:leading-14 text-center lg:text-left">
+                        <p className="text-2xl md:text-4xl font-black max-w-lg mx-auto lg:mr-0 lg:ml-auto mt-10 md:mt-20 text-white tracking-wide leading-tight md:leading-14 text-center lg:text-left">
                             contacto@rizes.com.mx
                         </p>
                     </div>

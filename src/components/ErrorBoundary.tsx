@@ -35,7 +35,7 @@ export default class ErrorBoundary extends Component<Props, State> {
       return (
         <div
           role="alert"
-          className="flex min-h-dvh flex-col items-center justify-center gap-4 bg-[#1d1b22] px-6 text-center text-white"
+          className="flex min-h-dvh flex-col items-center justify-center gap-4 bg-[#151A3B] px-6 text-center text-white"
         >
           <p className="text-lg font-medium">Algo salió mal al cargar la página.</p>
           <p className="max-w-md text-sm text-white/70">
@@ -44,7 +44,7 @@ export default class ErrorBoundary extends Component<Props, State> {
           <button
             type="button"
             onClick={this.handleRetry}
-            className="border border-white/40 px-5 py-2 text-sm transition-colors hover:bg-white hover:text-[#1d1b22]"
+            className="border border-white/40 px-5 py-2 text-sm transition-colors hover:bg-white hover:text-[#151A3B]"
           >
             Reintentar
           </button>

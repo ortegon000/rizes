@@ -110,7 +110,7 @@ export default function Header({ onMenuChange }: HeaderProps) {
           </li>
           <li className="text-2xl md:text-5xl font-semibold uppercase">
             <button
-              onClick={() => scrollToSection("services")}
+              onClick={() => scrollToSection("services-details")}
               className="hover:text-red-300 transition-colors text-left"
             >
               ¿Qué hacemos?

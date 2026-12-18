@@ -67,7 +67,8 @@ const VIDEO_CONFIGS: VideoConfig[] = [
     canvasKey: "canvas5",
     scrub: { trigger: "#canvas-5-spacer", start: "-20% top", end: "bottom top" },
     fadeIn: { trigger: "#text-images-4", start: "40% top", end: "60% top" },
-    fadeOut: { trigger: "#services", start: "top bottom", end: "20% top" },
+    // Was #services; retarget while Services is temporarily off the page
+    fadeOut: { trigger: "#banner-1", start: "top bottom", end: "20% top" },
   },
 ];
 
