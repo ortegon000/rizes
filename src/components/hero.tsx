@@ -10,7 +10,7 @@ export default function Hero({ zIndex = 20 }: HeroProps) {
   return (
     <>
       <Head>
-        {/* crossOrigin must match CSS mask-image fetch mode or Chrome ignores the preload */}
+        {/* Mask derived from Logo.tsx; crossOrigin must match CSS mask-image fetch mode */}
         <link
           rel="preload"
           as="image"
@@ -26,7 +26,7 @@ export default function Hero({ zIndex = 20 }: HeroProps) {
       >
         <div
           id="hero-key-logo-mask"
-          className="w-full h-full bg-[#1d1b22] overflow-hidden"
+          className="w-full h-full bg-[#151A3B] overflow-hidden"
         >
           <picture
             id="hero-key"
