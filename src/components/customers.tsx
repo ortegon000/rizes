@@ -72,7 +72,7 @@ export default function Customers() {
                 width={240}
                 height={120}
                 sizes="(max-width: 640px) 40vw, (max-width: 1024px) 20vw, 160px"
-                className="h-full w-auto max-w-full object-contain"
+                className="h-full w-auto max-w-full object-contain [filter:brightness(0)_invert(1)]"
               />
             </div>
           ))}
